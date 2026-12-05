@@ -68,3 +68,4 @@
 | [Try Hack Me](https://tryhackme.com/) | [Web Application Pentesting (WEB1)](https://x.com/tryhackme/status/2080300930751230070) | $299 | ⚔️Cyber | 26-Jul-2026 |
 | [Cyber Warfare Labs](https://cyberwarfare.live/) | [Cyber Security Analyst (C3SA)](https://cyberwarfare.live/certifications/cyber-security-analyst-c3sa) | $59 | ⚔️Cyber | ❓TBC |
 | [Cyber Warfare Labs](https://cyberwarfare.live/) | [Blue Team Fundamentals (BTF))](https://cyberwarfare.live/certifications/blue-team-fundamentals-btf) | $29 | ⚔️Cyber | ❓TBC |
+| [Cyber Warfare Labs](https://cyberwarfare.live/) | [Cloud Security Fundamentals (CSF))](https://cyberwarfare.live/certifications/cloud-security-fundamentals-csf/) | $TBC | ⚔️Cyber | ❓TBC |
